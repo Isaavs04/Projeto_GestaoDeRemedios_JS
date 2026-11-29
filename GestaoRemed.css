@@ -1,48 +1,92 @@
-html{
+html {
     scroll-behavior: smooth;
 }
 
-body{
+body {
     margin: 0;
 }
-#TelaGestao{
+
+#TelaBoasVindas {
+    margin: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: chartreuse;
+
+}
+
+#TelaGestao {
+    color: white;
     background-color: brown;
     width: 100%;
     height: 100vh;
-   
+
 }
-#TelaCadastro{
+
+#TelaCadastro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     margin: 0;
     width: 100%;
     height: 100vh;
-    background-color: darkblue;
+    padding: 50px;
+    color: darkblue;
+    background-color: white;
 }
-#cadastro{
+
+#TelaCadastro h2 {
+    text-transform: uppercase;
+    font-size: large;
+}
+
+#cadastro {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 20px;
-    color: white;
-    background-color: darkblue;
-    padding: 50px;
+    gap: 10px;
 }
-#cadastro input{
+
+#cadastro input {
+    font-size: medium;
     border-radius: 8px;
-    border: 2px solid darkblue;
-    height: 25px;
+    border: 2px solid rgba(0, 0, 139, 0.235);
+    height: 30px;
+    width: 400px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+hr{
+    color: darkblue;
+}
+
+#cadastro select {
+    font-size: medium;
+    border-radius: 8px;
+    color: darkblue;
+    background-color: white;
+    border: 2px solid rgba(0, 0, 139, 0.235);
+    height: 30px;
     width: 400px;
     margin-top: 10px;
     margin-bottom: 20px;
 }
 
-#btnCadastrar{
+#btnCadastrar {
+    margin-top: 50px;
     border-radius: 10px;
-    width: 300px;
+    width: 400px;
     height: 35px;
+    border: none;
     background-color: white;
     color: darkblue;
+    box-shadow: 2px 5px 10px  rgba(0, 0, 55, 0.319);
+    transition: 2s ease;
+}
+#btnCadastrar:hover{
+    background-color: darkblue;
+    color: white;
 }
 
-#remedios{
+#remedios {
     padding: 50px;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -50,13 +94,15 @@ body{
 }
 
 
-.estilo-btn{
+.estilo-btn {
     background-color: blueviolet;
 }
-footer{
+
+footer {
     background-color: aqua;
 }
-nav{
+
+nav {
     position: fixed;
     top: 0;
     left: 0;
@@ -71,6 +117,7 @@ nav{
     z-index: 1000;
     box-sizing: border-box;
 }
+
 .nav-links {
     list-style: none;
     display: flex;
@@ -89,4 +136,104 @@ nav{
     color: white;
     border-bottom: 2px solid white;
     padding-bottom: 3px;
+}
+
+.cadCadastro {
+    height: 650px;
+    padding: 20px;
+    color: darkblue;
+    background-color: white;
+
+    border-radius: 20px;
+    box-shadow: 2px 12px 8px rgba(1, 1, 56, 0.109);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;          
+    margin-bottom: 10px;
+}
+
+.cadCadastro img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+/* From Uiverse.io by neerajbaniwal */
+.btn-shine {
+    text-align: center;
+    transform: translate(-50%, -50%);
+    padding: 10px;
+    margin-top: 50px;
+    margin-left: 600px;
+    color: darkblue;
+    background: linear-gradient(to right, darkblue 0, #00ccff 10%, darkblue 20%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 5s infinite linear;
+    animation-fill-mode: forwards;
+    -webkit-text-size-adjust: none;
+    font-weight: 1000;
+    font-size: 35px;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+@-moz-keyframes shine {
+    0% {
+        background-position: 0;
+    }
+
+    60% {
+        background-position: 575px;
+    }
+
+    100% {
+        background-position: 575px;
+    }
+}
+
+@-webkit-keyframes shine {
+    0% {
+        background-position: 0;
+    }
+
+    60% {
+        background-position: 575px;
+    }
+
+    100% {
+        background-position: 575px;
+    }
+}
+
+@-o-keyframes shine {
+    0% {
+        background-position: 0;
+    }
+
+    60% {
+        background-position: 575px;
+    }
+
+    100% {
+        background-position: 575px;
+    }
+}
+
+@keyframes shine {
+    0% {
+        background-position: 0;
+    }
+
+    60% {
+        background-position: 575px;
+    }
+
+    100% {
+        background-position: 575px;
+    }
 }

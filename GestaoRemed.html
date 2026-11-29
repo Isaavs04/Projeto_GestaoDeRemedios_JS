@@ -9,39 +9,51 @@
     <script src="GestaoRemed.js"></script>
     <title>Gestão de remédios</title>
 </head>
+
 <body>
     <nav>
         <ul class="nav-links">
-        <li><a href="#Boas-Vindas">Início</a></li>
-        <li><a href="#TelaCadastro">Cadastro</a></li>
-        <li><a href="#TelaGestao">Estoque</a></li>
-    </ul>
+            <li><a href="#TelaBoasVindas">Início</a></li>
+            <li><a href="#TelaCadastro">Cadastro</a></li>
+            <li><a href="#TelaGestao">Estoque</a></li>
+        </ul>
     </nav>
+    <div id="TelaBoasVindas">
+    </div>
     <div id="TelaCadastro">
-        <h1>Cadastro do medicamento</h1>
+        <a href="#" class="btn-shine">Cadastro do medicamento</a>
         <div id="cadastro">
-            <div id="BasCadastro">
+            <div id="BasCadastro" class="cadCadastro">
+                <div class="card-header">
+                <h2>Dados comerciais</h2>
+                <img src="/img/coin.png">
+                </div>
+                <hr>
+                 <br>
                 <label>Nome do remédio</label>
                 <br>
-                <input type="text" id="nmRem">
+                <input type="text" id="nmRem" placeholder="Dipirona">
                 <br>
                 <label>Quantidade em estoque</label>
                 <br>
-                <input type="number" min="0" id="nrRem">
+                <input type="number" min="0" id="nrRem" placeholder="0">
                 <br>
                 <label>Data de válidade</label>
                 <br>
                 <input type="date" id="dtRem">
-                <hr>
-                <h2>Dados comerciais</h2>
                 <br>
                 <label>Preço de venda</label>
                 <br>
-                <input type="number" id="precoRem">
+                <input type="number" id="precoRem" placeholder="20,00">
             </div>
 
-            <div id="ApresentacaoUso">
-                <h2>Apresentação e uso</h2>
+            <div id="ApresentacaoUso" class="cadCadastro">
+                <div class="card-header">
+                    <h2>Apresentação e uso</h2>
+                    <img src="/img/pill.png">
+                </div>
+                <hr>
+                 <br>
                 <label>Forma farmacêutica</label>
                 <br>
                 <select>
@@ -56,7 +68,7 @@
                 <br>
                 <label>Quantidade por embalagem</label>
                 <br>
-                <input type="text" id="qtdRem">
+                <input type="text" id="qtdRem" placeholder="20 comprimidos">
                 <br>
                 <label>Via de administração</label>
                 <br>
@@ -68,27 +80,35 @@
                     <option>Nasal</option>
                 </select>
             </div>
-            <div id="Registro">
-                <h2>Identificação e registro</h2>
+            <div id="Registro" class="cadCadastro">
+                 <div class="card-header">
+                    <h2>Identificação e registro</h2>
+                    <img src="/img/bottle.png">
+                </div>                
+                <hr>
                 <br>
                 <label>Princípio ativo</label>
                 <br>
-                <input type="text" id="prinRem">
+                <input type="text" id="prinRem" placeholder="Dipirona monoidratada">
                 <br>
                 <label>Lote</label>
                 <br>
-                <input type="text" id="loteRem">
+                <input type="text" id="loteRem" placeholder="1256">
                 <br>
                 <label>Fabricante</label>
                 <br>
-                <input type="text" id="frabriRem">
+                <input type="text" id="frabriRem" placeholder="Laboratório">
                 <br>
                 <label>Registro MS</label>
                 <br>
-                <input type="text" id="regMsRem">
+                <input type="text" id="regMsRem" placeholder="0000000000000">
             </div>
-            <div id="ControleSeguranca">
-                <h2>Controle e segurança</h2>
+            <div id="ControleSeguranca" class="cadCadastro">
+                    <div class="card-header">
+                        <h2>Controle e segurança</h2>
+                        <img src="/img/protect.png">
+                    </div>
+                <hr>
                 <br>
                 <label>Tarja/Tipo de receita</label>
                 <br>
@@ -112,14 +132,14 @@
                 <br>
                 <label>Estoque mínimo</label>
                 <br>
-                <input type="text" id="alertRem">
+                <input type="number" id="alertRem" min="1" placeholder="1">
             </div>
         </div>
         <button id="btnCadastrar">Cadastrar</button>
     </div>
     <div id="TelaGestao">
         <div id="remedios">
-    </div>
+        </div>
     </div>
     <footer>
         <label>Isabelle Avelino dos Santos</label>
