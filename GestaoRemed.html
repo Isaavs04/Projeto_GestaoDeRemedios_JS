@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,24 +9,32 @@
     <script src="GestaoRemed.js"></script>
     <title>Gestão de remédios</title>
 </head>
-<body>
-    <div id="cadastro">
-        <label>Nome do remédio</label>
-        <input type="text" id="nmRem">
-        <br>
-        <label>Quantidade em estoque</label>
-        <input type="number" min="0" id="nrRem">
-        <br>
-        <label>Data de válidade</label>
-        <input type="date" id="dtRem">
-        <br>
-        <label>Dosagem</label>
-        <input type="text" id="dosRem">
-        <br>
-        <button id="btnCadastrar">Cadastrar</button>
-    </div>
-    <div id="remedios">
 
+<body>
+    <div id="TelaGestao">
+        <div id="cadastro">
+            <h1>Cadastro do medicamento</h1>
+            <label>Nome do remédio</label>
+            <br>
+            <input type="text" id="nmRem">
+            <br>
+            <label>Quantidade em estoque</label>
+            <br>
+            <input type="number" min="0" id="nrRem">
+            <br>
+            <label>Data de válidade</label>
+            <br>
+            <input type="date" id="dtRem">
+            <br>
+            <label>Dosagem</label>
+            <br>
+            <input type="text" id="dosRem">
+            <br>
+            <button id="btnCadastrar">Cadastrar</button>
+        </div>
+        <div id="remedios">
+        </div>
     </div>
 </body>
+
 </html>
