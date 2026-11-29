@@ -9,107 +9,121 @@
     <script src="GestaoRemed.js"></script>
     <title>Gestão de remédios</title>
 </head>
-
 <body>
+    <nav>
+        <ul class="nav-links">
+        <li><a href="#Boas-Vindas">Início</a></li>
+        <li><a href="#TelaCadastro">Cadastro</a></li>
+        <li><a href="#TelaGestao">Estoque</a></li>
+    </ul>
+    </nav>
+    <div id="TelaCadastro">
+        <h1>Cadastro do medicamento</h1>
         <div id="cadastro">
-            <h1>Cadastro do medicamento</h1>
-            <label>Nome do remédio</label>
-            <br>
-            <input type="text" id="nmRem">
-            <br>
-            <label>Quantidade em estoque</label>
-            <br>
-            <input type="number" min="0" id="nrRem">
-            <br>
-            <label>Data de válidade</label>
-            <br>
-            <input type="date" id="dtRem">
-            <br>
-            <h2>Apresentação e uso</h2>
-            <label>Forma farmacêutica</label>
-            <br>
-            <select>
-                <option>Selecione uma opção</option>
-                <option>Comprimido</option>
-                <option>Capsula</option>
-                <option>Xarope</option>
-                <option>Gotas</option>
-                <option>Pomada</option>
-                <option>Injetável</option>
-            </select>
-            <br>
-            <label>Quantidade por embalagem</label>
-            <br>
-            <input type="text" id="qtdRem">
-            <br>
-            <label>Via de administração</label>
-            <br>
-            <select>
-                <option>Selecione uma opção</option>
-                <option>Oral</option>
-                <option>Tópica</option>
-                <option>Injetável</option>
-                <option>Nasal</option>
-            </select>
-            <br>
-            <hr>
-            <h2>Identificação e registro</h2>
-            <br>
-            <label>Princípio ativo</label>
-            <br>
-            <input type="text" id="prinRem">
-            <br>
-            <label>Lote</label>
-            <br>
-            <input type="text" id="loteRem">
-            <br>
-            <label>Fabricante</label>
-            <br>
-            <input type="text" id="frabriRem">
-            <br>
-            <label>Registro MS</label>
-            <br>
-            <input type="text" id="regMsRem">
-            <br>
-            <hr>
-            <h2>Controle e segurança</h2>
-            <br>
-            <label>Tarja/Tipo de receita</label>
-            <br>
-            <select>
-                <option>Selecione uma opção</option>
-                <option>Venda livre</option>
-                <option>MIP</option>
-                <option>Tarja vermelha sem retenção</option>
-                <option>Tarja vermelha com retenção</option>
-                <option>Traja preta</option>
-            </select>
-            <br>
-            <label>Condições de armazenamento</label>
-            <br>
-            <select>
-                <option>Selecione uma opção</option>
-                <option>Temperatura ambiente</option>
-                <option>Refrigerado</option>
-                <option>Protegido da luz</option>
-            </select>
-            <br>           
-            <label>Estoque mínimo</label>
-            <br>
-            <input type="text" id="alertRem" >
-            <br>
-            <hr>
-            <h2>Dados comerciais</h2>
-            <br>
-            <label>Preço de venda</label>
-            <br>
-            <input type="number" id="precoRem">
-            <button id="btnCadastrar">Cadastrar</button>
+            <div id="BasCadastro">
+                <label>Nome do remédio</label>
+                <br>
+                <input type="text" id="nmRem">
+                <br>
+                <label>Quantidade em estoque</label>
+                <br>
+                <input type="number" min="0" id="nrRem">
+                <br>
+                <label>Data de válidade</label>
+                <br>
+                <input type="date" id="dtRem">
+                <hr>
+                <h2>Dados comerciais</h2>
+                <br>
+                <label>Preço de venda</label>
+                <br>
+                <input type="number" id="precoRem">
+            </div>
+
+            <div id="ApresentacaoUso">
+                <h2>Apresentação e uso</h2>
+                <label>Forma farmacêutica</label>
+                <br>
+                <select>
+                    <option>Selecione uma opção</option>
+                    <option>Comprimido</option>
+                    <option>Capsula</option>
+                    <option>Xarope</option>
+                    <option>Gotas</option>
+                    <option>Pomada</option>
+                    <option>Injetável</option>
+                </select>
+                <br>
+                <label>Quantidade por embalagem</label>
+                <br>
+                <input type="text" id="qtdRem">
+                <br>
+                <label>Via de administração</label>
+                <br>
+                <select>
+                    <option>Selecione uma opção</option>
+                    <option>Oral</option>
+                    <option>Tópica</option>
+                    <option>Injetável</option>
+                    <option>Nasal</option>
+                </select>
+            </div>
+            <div id="Registro">
+                <h2>Identificação e registro</h2>
+                <br>
+                <label>Princípio ativo</label>
+                <br>
+                <input type="text" id="prinRem">
+                <br>
+                <label>Lote</label>
+                <br>
+                <input type="text" id="loteRem">
+                <br>
+                <label>Fabricante</label>
+                <br>
+                <input type="text" id="frabriRem">
+                <br>
+                <label>Registro MS</label>
+                <br>
+                <input type="text" id="regMsRem">
+            </div>
+            <div id="ControleSeguranca">
+                <h2>Controle e segurança</h2>
+                <br>
+                <label>Tarja/Tipo de receita</label>
+                <br>
+                <select>
+                    <option>Selecione uma opção</option>
+                    <option>Venda livre</option>
+                    <option>MIP</option>
+                    <option>Tarja vermelha sem retenção</option>
+                    <option>Tarja vermelha com retenção</option>
+                    <option>Traja preta</option>
+                </select>
+                <br>
+                <label>Condições de armazenamento</label>
+                <br>
+                <select>
+                    <option>Selecione uma opção</option>
+                    <option>Temperatura ambiente</option>
+                    <option>Refrigerado</option>
+                    <option>Protegido da luz</option>
+                </select>
+                <br>
+                <label>Estoque mínimo</label>
+                <br>
+                <input type="text" id="alertRem">
+            </div>
         </div>
-        <div id="TelaGestao"></div>
-        <div id="remedios">
-        </div>
+        <button id="btnCadastrar">Cadastrar</button>
     </div>
+    <div id="TelaGestao">
+        <div id="remedios">
+    </div>
+    </div>
+    <footer>
+        <label>Isabelle Avelino dos Santos</label>
+    </footer>
 </body>
 
 </html>
