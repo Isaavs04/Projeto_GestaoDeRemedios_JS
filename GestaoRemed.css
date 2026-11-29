@@ -15,11 +15,13 @@ body {
 }
 
 #TelaGestao {
-    color: white;
-    background-color: brown;
+    display: flex;
+    flex-direction: column;
+    color: darkblue;
+    background-color: white;
     width: 100%;
     height: 100vh;
-
+    padding: 50px;
 }
 
 #TelaCadastro {
@@ -92,10 +94,28 @@ hr{
     grid-template-columns: repeat(5, 1fr);
     gap: 16px;
 }
-
-
+.cardEstilo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    border: 2px darkblue solid;
+    height: 600px;
+}
 .estilo-btn {
-    background-color: blueviolet;
+    width: 200px;
+    height: 30px;
+    background-color: white;
+    color: darkblue;
+    border: 1px solid darkblue;
+    border-radius: 10px;
+    transition: 2s ease;
+}
+
+.estilo-btn:hover {
+    background-color: darkblue;
+    color: white;
 }
 
 footer {

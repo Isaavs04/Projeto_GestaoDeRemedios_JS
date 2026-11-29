@@ -16,6 +16,7 @@ $('#document').ready(function(){
         let btnRemover = document.createElement('button');
         btnRemover.textContent = 'Remover';
         btnRemover.classList.add('estilo-btn');
+        divReme.classList.add('cardEstilo');
         //colocando na tela
         divReme.appendChild(noomeRemedio);
         divReme.appendChild(estoqueRem);
