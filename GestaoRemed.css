@@ -8,8 +8,8 @@ body{
 #cadastro{
     width: 700px;
     height: 100%;
-    color: darkblue;
-    background-color: aliceblue;
+    color: white;
+    background-color: darkblue;
     padding: 50px;
 }
 #cadastro input{
@@ -22,10 +22,11 @@ body{
 }
 
 #btnCadastrar{
-    width: 100px;
-    height: 30px;
-    background-color: darkblue;
-    color: white;
+    border-radius: 10px;
+    width: 300px;
+    height: 35px;
+    background-color: white;
+    color: darkblue;
 }
 
 #remedios{
